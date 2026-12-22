@@ -29,6 +29,7 @@ free online resources on meditation and mindfulness. ideally free, downloadable 
 
 ## 📱️ apps
 * ⭐️ [Medito App](https://meditofoundation.org/medito-app/) (and/ios/mp3) Free and open-source meditation app by the [Medito Foundation](https://meditofoundation.org/), with lots of guided meditations, e.g. 30d challenge, loving-kindness, beginner course. ![alt text][ccbyncsa]
+* [Terhon Zen](https://github.com/farulev/terhon-zen) (and) Open-source offline Vipassana meditation app for Android with science-backed soundscapes and an on-device AI guide; no ads, no sign-up required.
 
 ## 🔖️ legend 
 (and) android app   
