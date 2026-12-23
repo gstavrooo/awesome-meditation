@@ -9,6 +9,7 @@ free online resources on meditation and mindfulness. ideally free, downloadable 
 
 ## 📖️ readings 
 * ⭐️ [How to find your mindfulness](https://psyche.co/guides/how-to-find-the-mindfulness-practice-that-works-for-you) (html) What is mindfulness and where can one individually find and live it - from psyche.co (medium)
+* [Dhammatools](https://dhammatools.com/) (html) A verse of the day from the Dhammapada, Pali and English, free with no sign-up; plus a wooden-fish counter for breath practice (short)
 * [How to Meditate by SpiritRock.org](https://www.spiritrock.org/articles/introduction-to-insight-meditation) (html) Short introduction to insight, mindfulness and loving-kindness meditation with instructions (short)
 * [Mindfulness in Plain English](https://mindfulness-in-plain-english.github.io/) (html) Henepola Gunaratana on insight meditation for the lay person (long)
 * [Radical Compassion](https://insighttimer.com/blog/radical-compassion-part-1-loving-ourselves-and-our-world-into-healing/) (html/str) Tara Brach on Radical Compassion and her 4-step approach - RAIN (long)
