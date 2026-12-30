@@ -3,6 +3,7 @@ free online resources on meditation and mindfulness. ideally free, downloadable 
 
 ## 🎵️ guided meditations 
 * ⭐️ [QuietKit](https://quietkit.com) (mp3) short guided meditation on the breath with different lengths available; with ambient background (≤10mins)
+* [Jijnasu](https://jijnasu.co/) (str) 65 guided and silent meditations from many traditions, with instructions, cautions and sources for each; no sign-up required
 * [self-compassion.org](https://self-compassion.org/self-compassion-practices/#guided-practices) (mp3) 7 self-compassion meditations by Dr. Kristin Neff (5-20mins)
 * [SF Center for Acceptance and Commitment Therapy](https://sf-act.com/resources.php) (mp3) 29 guided meditations on the breath, acceptance and compassion (3-30mins)
 * [UCLA Mindful Awareness Research Center](https://www.uclahealth.org/uclamindful/guided-meditations) (mp3) 8 guided meditations by UCLA MARC's Director of Mindfulness Education, Diana Winston ![alt text][ccbyncnd] (3-20mins)
